@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+ :root {
+  /* --background: #ffffff;
+  --foreground: #171717; */
+
+  /*  */
+}
+
+@theme inline {
+  /* ========== PRIMARY COLORS ========== */
+  --color-primary: #002828;        /* Deep Teal */
+  --color-primary-light: #66B2B2;    /* Veranda Blue  */
+  --color-white: #FFFFFF;         /* Pure White */
+
+  /* ========== SECONDARY COLORS ========== */
+  --color-secondary: #025C65;      /* Blue Stone */
+  --color-dark: #1A1F1E;           /* Charcoal Black */
+  --color-muted: #B0B1AB;          /* Silver Chalice */
+  --color-accent: #EAE7D4;         /* White Rock */
+
+  /* ========== UI STATE COLORS ========== */
+  --color-focus: #DFF0DA;          /* Focus */
+  --color-highlight: #6FA8B8;      /* Highlight */
+  --color-error: #D54B3D;          /* Error */
+
+
+  
+
+  --font-poppins: 'Poppins', sans-serif;
+  --font-dm-sans: 'DM Sans', sans-serif;
+}
+
+/* @media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+} */
+
+/* body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+} */
+
+
+
+.font-poppins {
+  font-family: var(--font-poppins);
+}
+
+.typography-subhead {
+  font-family: var( --font-dm-sans);
+  font-weight: 400;
+  font-size: 2.25rem; 
+  line-height: 1.2; 
+  letter-spacing: 0;
+}
+
+.typography-intro-copy {
+  font-family: var(--font-poppins);
+  font-weight: 600; 
+  font-size: 1.375rem; 
+  line-height: 1.2; 
+  letter-spacing: 0;
+}
+
+
+.typography-body-copy {
+  font-family: var(--font-dm-sans);
+  font-weight: 400; 
+  font-size: 1.125rem; 
+  line-height: 1.2;
+  letter-spacing: 0;
+}
+
+button {
+  cursor: pointer;
+}
+
+h1,h2,h3,h4,h5,h6 {
+  font-family: var(--font-poppins);
+}
+
+p, li, span, a {
+  font-family: var(--font-dm-sans);
+}
